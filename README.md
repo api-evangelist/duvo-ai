@@ -72,7 +72,7 @@ Duvo (taskcrew Inc.) is a process intelligence and automation platform that capt
 
 Everything profiled for Duvo Ai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/duvo-ai/](https://apis.io/providers/duvo-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (26)
+### APIs (35)
 
 - [Duvo Ai Agent Folders API](https://apis.io/apis/duvo-ai/duvo-ai-agent-folders-api/) — Organize agents into folders
 - [Duvo Ai Agent Memory API](https://apis.io/apis/duvo-ai/duvo-ai-agent-memory-api/) — Read an agent's memory files (the Memory feature in the Duvo UI)
@@ -100,6 +100,15 @@ Everything profiled for Duvo Ai is published on APIs.io rather than in this repo
 - [Duvo Ai Suggestions API](https://apis.io/apis/duvo-ai/duvo-ai-suggestions-api/) — List, apply, and dismiss an Agent's improvement suggestions (the suggestions inbox in the Duvo UI)
 - [Duvo Ai Team API](https://apis.io/apis/duvo-ai/duvo-ai-team-api/) — Inspect the team and members associated with the API key
 - [Duvo Ai Triggers API](https://apis.io/apis/duvo-ai/duvo-ai-triggers-api/) — Configure event triggers that start a Run automatically when an external event fires (e.g. an email arrives, a Linear issue is created, or a file changes in…
+- [Duvo Ai Automations API](https://apis.io/apis/duvo-ai/duvo-ai-automations-api/) — List and manage automations — the workspace container that groups the agents and queues making up one end-to-end process
+- [Duvo Ai Case Attachments API](https://apis.io/apis/duvo-ai/duvo-ai-case-attachments-api/) — Upload, list, download, and remove the files attached to a case
+- [Duvo Ai Cases UI API](https://apis.io/apis/duvo-ai/duvo-ai-cases-ui-api/) — The Cases UI API from Duvo Ai — 1 operation(s) for cases ui.
+- [Duvo Ai Clarity Export API](https://apis.io/apis/duvo-ai/duvo-ai-clarity-export-api/) — The Clarity Export API from Duvo Ai — 3 operation(s) for clarity export.
+- [Duvo Ai Clarity Guest Interviews API](https://apis.io/apis/duvo-ai/duvo-ai-clarity-guest-interviews-api/) — The Clarity Guest Interviews API from Duvo Ai — 1 operation(s) for clarity guest interviews.
+- [Duvo Ai Clarity Process Invite Links API](https://apis.io/apis/duvo-ai/duvo-ai-clarity-process-invite-links-api/) — The Clarity Process Invite Links API from Duvo Ai — 3 operation(s) for clarity process invite links.
+- [Duvo Ai Clarity Interview API](https://apis.io/apis/duvo-ai/duvo-ai-clarityinterview-api/) — The ClarityInterview API from Duvo Ai — 12 operation(s) for clarityinterview.
+- [Duvo Ai Invites API](https://apis.io/apis/duvo-ai/duvo-ai-invites-api/) — Invite people to a team — one at a time or in bulk, scoped to a Clarity process or the whole team — and manage the team's shareable invite link
+- [Duvo Ai Notifications API](https://apis.io/apis/duvo-ai/duvo-ai-notifications-api/) — List, read, dismiss, and clear the authenticated user's team notifications (the Notification Center in the Duvo UI)
 
 ### Published properties
 
@@ -122,6 +131,15 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Duvo Ai Agentic Access](https://apis.io/agentic-access/duvo-ai/duvo-ai-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [AutomationConfigJsonValue](https://apis.io/schemas/duvo-ai/duvo-ai-automation-config-json-value/)
+- [AutomationConfigJsonValueInput](https://apis.io/schemas/duvo-ai/duvo-ai-automation-config-json-value-input/)
+- [AutomationPolicyJsonValue](https://apis.io/schemas/duvo-ai/duvo-ai-automation-policy-json-value/)
+- [CaseJsonDataValueInput](https://apis.io/schemas/duvo-ai/duvo-ai-case-json-data-value-input/)
 
 #### Collections (26)
 
@@ -154,11 +172,42 @@ Postman and Open Collection request collections.
 - [Duvo Public Agent Folders Team API](https://apis.io/collections/duvo-ai/open-duvo-ai-team-api/)
 - …and 1 more published on APIs.io
 
-#### Overlays (1)
+#### Overlays (37)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Duvo Ai Agent Folders Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-agent-folders-api-phrasing-overlay/)
+- [Duvo Ai Agent Memory Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-agent-memory-api-phrasing-overlay/)
+- [Duvo Ai Agents Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-agents-api-phrasing-overlay/)
+- [Duvo Ai Automations Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-automations-api-phrasing-overlay/)
+- [Duvo Ai Case Attachments Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-case-attachments-api-phrasing-overlay/)
+- [Duvo Ai Case Triggers Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-case-triggers-api-phrasing-overlay/)
+- [Duvo Ai Cases Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-cases-api-phrasing-overlay/)
+- [Duvo Ai Cases Ui Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-cases-ui-api-phrasing-overlay/)
+- [Duvo Ai Clarity Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-clarity-api-phrasing-overlay/)
+- [Duvo Ai Clarity Export Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-clarity-export-api-phrasing-overlay/)
+- [Duvo Ai Clarity Guest Interviews Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-clarity-guest-interviews-api-phrasing-overlay/)
+- [Duvo Ai Clarity Process Invite Links Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-clarity-process-invite-links-api-phrasing-overlay/)
+- [Duvo Ai Clarityinterview Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-clarityinterview-api-phrasing-overlay/)
+- [Duvo Ai Clarityv2 Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-clarityv2-api-phrasing-overlay/)
+- [Duvo Ai Connections Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-connections-api-phrasing-overlay/)
+- [Duvo Ai Credentials Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-credentials-api-phrasing-overlay/)
+- [Duvo Ai Duvo Pulse Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-duvo-pulse-api-phrasing-overlay/)
+- [Duvo Ai Files Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-files-api-phrasing-overlay/)
+- [Duvo Ai Integrations Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-integrations-api-phrasing-overlay/)
+- [Duvo Ai Invites Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-invites-api-phrasing-overlay/)
+- [Duvo Ai Mcp Api Certification Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-mcp-api-certification-overlay/)
+- [Duvo Ai Mcp Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-mcp-api-phrasing-overlay/)
+- [Duvo Ai Notifications Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-notifications-api-phrasing-overlay/)
 - [Duvo Ai Openapi Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-openapi-overlay/)
+- [Duvo Ai Organizations Api Phrasing Overlay](https://apis.io/overlays/duvo-ai/duvo-ai-organizations-api-phrasing-overlay/)
+- …and 12 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Duvo Ai API Rules](https://apis.io/rules/duvo-ai/duvo-ai-rules/)
 
 #### Security (2)
 
@@ -173,6 +222,19 @@ The permissions the API asks for.
 
 - [Duvo Ai Scopes](https://apis.io/scopes/duvo-ai/duvo-ai-scopes/)
 
+#### Plans and pricing (2)
+
+Published plans, tiers and prices.
+
+- [Duvo Ai Plans Pricing](https://apis.io/plans/duvo-ai/duvo-ai-plans-pricing/)
+- [Duvo Ai Price Estimates](https://apis.io/plans/duvo-ai/duvo-ai-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Duvo Ai Finops](https://apis.io/finops/duvo-ai/duvo-ai-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -184,25 +246,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://www.duvo.ai/pricing)
 - [Sign up](https://www.duvo.ai/signup)
 - [Support](https://www.duvo.ai/contact)
+- [Changelog](https://docs.duvo.ai/changelog)
 - [Blog](https://www.duvo.ai/blog)
+- [Trust centre](https://www.duvo.ai/trust-center)
 - [Terms of service](https://www.duvo.ai/terms)
 - [Privacy policy](https://www.duvo.ai/privacy)
 - [GitHub](https://github.com/duvoai)
+- [Status](https://status.duvo.ai/)
 
 ## API Evangelist rating
 
-**Kin Score 56.7** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 64.3** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 80.0 |
-| Contract quality | 60.5 |
-| Contract governance | 4.5 |
-| Operational transparency | 10.5 |
+| Discoverability | 75.0 |
+| Contract quality | 59.2 |
+| Contract governance | 18.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 73.2 |
-| Access clarity | 38.2 |
+| Access clarity | 75.5 |
 
-**Agent readiness 61.4** — agent-ready (gated down from agent-native)
+**Agent readiness 59.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -213,9 +278,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | documented (partial credit) |
 | Error Semantics | derived (partial credit) |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -227,8 +292,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | three_quarters (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
 
-**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/duvo-ai/](https://apis.io/providers/duvo-ai/).
 
